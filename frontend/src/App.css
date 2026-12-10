@@ -1,0 +1,2037 @@
+/* ==========================================================================
+   AI for Vedic Epistemology — Premium Scholarly Research Theme
+   Refined Typography, Warm Manuscript Aesthetics & Clean Micro-interactions
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Eczar:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Color Palette */
+  --bg-parchment: #FDFBF7;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F6F3EC;
+  --bg-hover: #EFEBE0;
+
+  --border-delicate: #E8E2D5;
+  --border-focus: #C8963E;
+
+  --text-primary: #1C1917;
+  --text-secondary: #57534E;
+  --text-tertiary: #8C827A;
+
+  --accent-terracotta: #A8322D;
+  --accent-terracotta-hover: #8B241F;
+  --accent-terracotta-soft: #FBF0EF;
+
+  --accent-gold: #C8963E;
+  --accent-gold-soft: #FDF8ED;
+
+  --badge-sutra: #8B241F;
+  --badge-bhasya: #1E3A8A;
+  --badge-tika: #14532D;
+
+  --shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.04), 0 1px 2px rgba(28, 25, 23, 0.03);
+  --shadow-md: 0 4px 12px rgba(28, 25, 23, 0.05), 0 2px 4px rgba(28, 25, 23, 0.03);
+  --shadow-lg: 0 12px 28px rgba(28, 25, 23, 0.07), 0 4px 8px rgba(28, 25, 23, 0.04);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-parchment);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  background-image: radial-gradient(#E8E2D5 0.75px, transparent 0.75px);
+  background-size: 24px 24px;
+}
+
+/* --------------------------------------------------------------------------
+   Header / Masthead
+   -------------------------------------------------------------------------- */
+.site-header {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-delicate);
+  padding: 1.25rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+.header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.title-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.emblem {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-terracotta);
+  color: #FFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 1.3rem;
+  box-shadow: 0 2px 6px rgba(168, 50, 45, 0.25);
+  flex-shrink: 0;
+}
+
+.title-text h1 {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.title-text .subtitle {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn-header {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-delicate);
+  color: var(--text-primary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all 0.15s ease;
+}
+
+.btn-header:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-focus);
+}
+
+/* --------------------------------------------------------------------------
+   Main Layout & Hero Section
+   -------------------------------------------------------------------------- */
+.main-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 6rem;
+}
+
+.hero-banner {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 2.5rem;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--accent-gold-soft);
+  color: #8C6218;
+  border: 1px solid rgba(200, 150, 62, 0.28);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 2.1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.hero-description {
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* --------------------------------------------------------------------------
+   Search Box Card
+   -------------------------------------------------------------------------- */
+.search-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 1.75rem;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.search-card:focus-within {
+  border-color: var(--border-focus);
+  box-shadow: var(--shadow-lg), 0 0 0 3px rgba(200, 150, 62, 0.12);
+}
+
+.search-form {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.query-input-wrapper {
+  flex: 1;
+  min-width: 280px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-tertiary);
+  pointer-events: none;
+  font-size: 1.1rem;
+}
+
+.query-input {
+  width: 100%;
+  padding: 0.9rem 1rem 0.9rem 2.75rem;
+  font-size: 1.02rem;
+  font-family: inherit;
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-md);
+  background: var(--bg-parchment);
+  color: var(--text-primary);
+  transition: all 0.15s ease;
+}
+
+.query-input:focus {
+  outline: none;
+  background: #FFF;
+  border-color: var(--accent-gold);
+}
+
+.school-dropdown {
+  padding: 0.9rem 1.25rem;
+  font-size: 0.92rem;
+  font-family: inherit;
+  font-weight: 500;
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-md);
+  background: var(--bg-parchment);
+  color: var(--text-primary);
+  cursor: pointer;
+  min-width: 200px;
+  transition: all 0.15s ease;
+}
+
+.school-dropdown:focus {
+  outline: none;
+  border-color: var(--accent-gold);
+  background: #FFF;
+}
+
+.submit-btn {
+  background: var(--accent-terracotta);
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.75rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 4px rgba(168, 50, 45, 0.2);
+  transition: all 0.15s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: var(--accent-terracotta-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(168, 50, 45, 0.28);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Suggested Queries */
+.suggestions-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border-delicate);
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+
+.suggestions-label {
+  font-weight: 600;
+  color: var(--text-tertiary);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.suggestion-chip {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-delicate);
+  color: var(--text-primary);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+
+.suggestion-chip:hover {
+  background: var(--accent-gold-soft);
+  border-color: var(--accent-gold);
+  color: #8C6218;
+}
+
+/* --------------------------------------------------------------------------
+   Corpus Coverage & Metadata Modal
+   -------------------------------------------------------------------------- */
+.coverage-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.coverage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.coverage-header h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.15rem;
+  color: var(--accent-terracotta);
+}
+
+.coverage-description {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.coverage-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-md);
+}
+
+.coverage-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  background: #FFF;
+}
+
+.coverage-table th {
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-delicate);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.coverage-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-delicate);
+  color: var(--text-primary);
+}
+
+.coverage-table tr:last-child td {
+  border-bottom: none;
+}
+
+.coverage-table tr:hover td {
+  background: #FDFDFB;
+}
+
+/* --------------------------------------------------------------------------
+   Results Section & Telemetry Bar
+   -------------------------------------------------------------------------- */
+.telemetry-bar {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-md);
+  margin-bottom: 2rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-sm);
+}
+
+.telemetry-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.telemetry-val {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Epistemic Abstention Banner
+   -------------------------------------------------------------------------- */
+.abstention-card {
+  background: #FFFBF5;
+  border: 1px solid #F0DFBF;
+  border-left: 4px solid #C8963E;
+  padding: 1.75rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 2.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.abstention-badge {
+  display: inline-block;
+  background: rgba(200, 150, 62, 0.15);
+  color: #8C6218;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.6rem;
+}
+
+.abstention-card h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.abstention-card p {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* --------------------------------------------------------------------------
+   School Tradition Sections
+   -------------------------------------------------------------------------- */
+.school-block {
+  margin-bottom: 3rem;
+}
+
+.school-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--border-delicate);
+  margin-bottom: 1.25rem;
+}
+
+.school-title {
+  font-family: 'Cinzel', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.doxography-badge {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #854D0E;
+  background: #FEF9C3;
+  border: 1px solid #FEF08A;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  text-transform: none;
+}
+
+.passage-tally {
+  font-size: 0.85rem;
+  color: var(--text-tertiary);
+  font-weight: 500;
+}
+
+/* Synthesis Card */
+.synthesis-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-delicate);
+  border-left: 3px solid var(--accent-terracotta);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.synthesis-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+}
+
+.synthesis-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-terracotta);
+}
+
+.verified-indicator {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #166534;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.synthesis-text {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Passage Cards & 7-Layer Drawer
+   -------------------------------------------------------------------------- */
+.passage-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: all 0.15s ease;
+}
+
+.passage-card:hover {
+  border-color: #D6CEBE;
+  box-shadow: var(--shadow-md);
+}
+
+.passage-summary-bar {
+  padding: 0.9rem 1.25rem;
+  background: #FFF;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.12s ease;
+}
+
+.passage-summary-bar:hover {
+  background: var(--bg-subtle);
+}
+
+.layer-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.layer-sutra {
+  background: #FEE2E2;
+  color: var(--badge-sutra);
+  border: 1px solid #FECACA;
+}
+
+.layer-bhasya {
+  background: #DBEAFE;
+  color: var(--badge-bhasya);
+  border: 1px solid #BFDBFE;
+}
+
+.layer-tika {
+  background: #DCFCE7;
+  color: var(--badge-tika);
+  border: 1px solid #BBF7D0;
+}
+
+.passage-id-code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--accent-terracotta);
+  flex: 1;
+}
+
+.passage-score-badge {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-delicate);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.chevron-icon {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  transition: transform 0.2s ease;
+}
+
+/* Open Passage Drawer */
+.passage-drawer {
+  padding: 1.5rem;
+  border-top: 1px solid var(--border-delicate);
+  background: #FAFAF7;
+}
+
+.section-context-bar {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px dashed var(--border-delicate);
+}
+
+.script-nav-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-delicate);
+  padding-bottom: 0.4rem;
+}
+
+.script-tab {
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.script-tab:hover {
+  color: var(--text-primary);
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.script-tab.active {
+  color: var(--accent-terracotta);
+  background: var(--accent-terracotta-soft);
+}
+
+/* Primary Sanskrit Text Area */
+.text-box {
+  background: #FFF;
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.sanskrit-text {
+  font-family: 'Eczar', Georgia, serif;
+  font-size: 1.18rem;
+  line-height: 1.85;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.sanskrit-text[lang="sa-Deva"] {
+  font-size: 1.35rem;
+  line-height: 2.1;
+  font-weight: 500;
+}
+
+.sanskrit-text[lang="sa-slp1"] {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #334155;
+}
+
+/* Metadata & Retrieval Info Tabs */
+.metadata-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  background: #FFF;
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  font-size: 0.88rem;
+}
+
+.meta-field-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-tertiary);
+  margin-bottom: 0.2rem;
+}
+
+.meta-field-val {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Drawer Footer */
+.drawer-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  color: var(--text-tertiary);
+  padding-top: 0.75rem;
+}
+
+.btn-copy {
+  background: var(--bg-card);
+  border: 1px solid var(--border-delicate);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all 0.12s ease;
+}
+
+.btn-copy:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-focus);
+}
+
+/* --------------------------------------------------------------------------
+   Loading / Spinners
+   -------------------------------------------------------------------------- */
+.loading-box {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: var(--text-secondary);
+}
+
+.loading-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--border-delicate);
+  border-top-color: var(--accent-terracotta);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* --------------------------------------------------------------------------
+   English Translation & Explanation Panels
+   -------------------------------------------------------------------------- */
+.english-analysis-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  margin-bottom: 1.25rem;
+}
+
+.translation-box {
+  background: #FFFFFF;
+  border: 1px solid #E2D9C8;
+  border-left: 4px solid var(--accent-terracotta);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.4rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.explanation-callout-box {
+  background: #FDFBF7;
+  border: 1px solid #E6DEC9;
+  border-left: 4px solid var(--accent-gold);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.4rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.box-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+  margin-bottom: 0.6rem;
+}
+
+.box-icon {
+  font-size: 0.95rem;
+}
+
+.english-translation-text {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #1A1A1A;
+  font-weight: 500;
+}
+
+.english-explanation-text {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: #374151;
+}
+
+/* Key Epistemological Terms */
+.key-terms-box {
+  background: #F8F9FA;
+  border: 1px dashed #CBD5E1;
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+}
+
+.terms-chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.term-badge {
+  display: inline-block;
+  background: #EFF6FF;
+  color: #1E40AF;
+  border: 1px solid #BFDBFE;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  line-height: 1.3;
+}
+
+/* School Findings Callout */
+.school-findings-box {
+  margin-top: 1rem;
+  padding: 0.9rem 1.1rem;
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: var(--radius-sm);
+}
+
+.findings-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #92400E;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.findings-body {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #78350F;
+}
+
+/* --------------------------------------------------------------------------
+   Situation-Aware Wisdom & Dharma Guidance Cards
+   -------------------------------------------------------------------------- */
+.situation-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-delicate);
+  border-top: 4px solid var(--accent-terracotta);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.situation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-delicate);
+}
+
+.situation-badge {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--accent-terracotta);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.human-ai-notice {
+  font-size: 0.78rem;
+  color: var(--text-tertiary);
+  font-weight: 500;
+  background: var(--bg-subtle);
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-delicate);
+}
+
+.guidance-section {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+}
+
+.guidance-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.5rem;
+}
+
+.guidance-text {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* Sub-card themes */
+.understanding-box {
+  background: #FDFBF7;
+  border-color: #E8E0D0;
+}
+
+.understanding-box .guidance-title {
+  color: #78350F;
+}
+
+.wisdom-box {
+  background: #F8FAFC;
+  border-color: #E2E8F0;
+}
+
+.wisdom-box .guidance-title {
+  color: #1E3A8A;
+}
+
+.source-box {
+  background: #FEFCE8;
+  border-color: #FEF08A;
+}
+
+.source-box .guidance-title {
+  color: #854D0E;
+}
+
+.source-quote {
+  font-family: 'Eczar', Georgia, serif;
+  font-size: 1.05rem;
+  color: #713F12;
+  font-weight: 500;
+}
+
+.source-disclaimer {
+  font-size: 0.76rem;
+  color: #A16207;
+  margin-top: 0.4rem;
+  font-style: italic;
+}
+
+.application-box {
+  background: #F0FDF4;
+  border-color: #BBF7D0;
+}
+
+.application-box .guidance-title {
+  color: #166534;
+}
+
+.action-box {
+  background: #FAF5FF;
+  border-color: #E9D5FF;
+}
+
+.action-box .guidance-title {
+  color: #6B21A8;
+}
+
+.action-list {
+  margin: 0;
+  padding-left: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.action-item {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #4C1D95;
+}
+
+.reflective-box {
+  background: #FFF1F2;
+  border-color: #FECDD3;
+  border-left: 4px solid #E11D48;
+}
+
+.reflective-box .guidance-title {
+  color: #9F1239;
+}
+
+.reflective-text {
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: #881337;
+  font-style: italic;
+}
+
+/* Safety Crisis Card */
+.safety-crisis-card {
+  background: #FFF1F2;
+  border: 2px solid #FDA4AF;
+  border-left: 6px solid #E11D48;
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-md);
+}
+
+.safety-header {
+  margin-bottom: 0.75rem;
+}
+
+.safety-badge {
+  background: #FFE4E6;
+  color: #BE123C;
+  border: 1px solid #FECDD3;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.safety-crisis-card h2 {
+  font-size: 1.35rem;
+  color: #9F1239;
+  margin: 0.5rem 0 0.75rem 0;
+}
+
+.safety-subtext {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: #881337;
+  margin-bottom: 1.25rem;
+}
+
+.safety-steps-box {
+  background: #FFFFFF;
+  border: 1px solid #FECDD3;
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.safety-steps-box strong {
+  display: block;
+  font-size: 0.92rem;
+  color: #9F1239;
+  margin-bottom: 0.75rem;
+}
+
+.safety-steps-box ul {
+  margin: 0;
+  padding-left: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.safety-steps-box li {
+  font-size: 0.92rem;
+  color: #4C0519;
+  line-height: 1.5;
+}
+
+.safety-footer-note {
+  font-size: 0.95rem;
+  color: #BE123C;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Mitra Companion Response Card (Warm, Supportive Friend UI)
+   -------------------------------------------------------------------------- */
+.companion-response-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem 2.5rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.companion-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-delicate);
+}
+
+.companion-avatar {
+  font-size: 2rem;
+  width: 50px;
+  height: 50px;
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.companion-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.companion-title {
+  font-family: 'Cinzel', serif;
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin: 0 0 0.25rem 0;
+}
+
+.companion-subtitle {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.companion-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.companion-letter {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.letter-text {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.empathy-lead {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #2D3748;
+  font-weight: 500;
+  border-left: 3px solid #2B6CB0;
+  padding-left: 1.2rem;
+  background: #F7FAFC;
+  padding: 1rem 1.25rem;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+.wisdom-highlight-card {
+  background: #FFFDF9;
+  border: 1px solid #F6E05E;
+  border-left: 4px solid #D69E2E;
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+}
+
+.wisdom-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #975A16;
+  margin-bottom: 0.5rem;
+}
+
+.application-box {
+  background: #F0FFF4;
+  border: 1px solid #C6F6D5;
+  border-left: 4px solid #38A169;
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+}
+
+.application-box .wisdom-label {
+  color: #22543D;
+}
+
+.gentle-steps-card {
+  background: #FAF5FF;
+  border: 1px solid #E9D8FD;
+  border-left: 4px solid #805AD5;
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+}
+
+.gentle-steps-card .wisdom-label {
+  color: #553C9A;
+}
+
+.gentle-steps-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.gentle-step-item {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #44337A;
+}
+
+.courage-quote-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #FFF5F5;
+  border: 1px dashed #FEB2B2;
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.4rem;
+}
+
+.courage-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.courage-text {
+  font-size: 1.05rem;
+  font-style: italic;
+  font-weight: 500;
+  color: #9B2C2C;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Primary Evidence Banner */
+.primary-evidence-banner {
+  background: #FDFBF7;
+  border: 1px solid #E2D9C8;
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.evidence-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.evidence-icon {
+  font-size: 1.2rem;
+}
+
+.evidence-source {
+  font-size: 0.9rem;
+  color: #744210;
+}
+
+.evidence-quote {
+  font-family: 'Eczar', Georgia, serif;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: #4A3319;
+  margin: 0 0 0.85rem 0;
+  padding-left: 0.75rem;
+  border-left: 2px solid #D69E2E;
+  font-style: italic;
+}
+
+.evidence-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #EFE8DA;
+}
+
+.verified-pill {
+  color: #2F855A;
+  font-weight: 600;
+}
+
+.citation-code {
+  font-family: monospace;
+  background: #EDF2F7;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  color: #4A5568;
+}
+
+/* Collapsible Sanskrit sources toggle */
+.sources-toggle-container {
+  margin-top: 1rem;
+}
+
+.btn-toggle-sources {
+  width: 100%;
+  background: #F7FAFC;
+  border: 1px solid var(--border-delicate);
+  color: var(--text-secondary);
+  padding: 0.85rem 1.25rem;
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-toggle-sources:hover {
+  background: #EDF2F7;
+  color: var(--text-primary);
+}
+
+.sources-expanded-area {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed var(--border-delicate);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sources-intro-note {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 0;
+}
+
+/* Factual answer blocks */
+.factual-answer-block {
+  padding: 1.25rem;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+}
+
+.factual-school-title {
+  font-family: 'Cinzel', serif;
+  font-size: 1.15rem;
+  color: #2D3748;
+  margin: 0 0 0.5rem 0;
+}
+
+.secondary-note {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+
+
+/* ==========================================================================
+   WOW FACTOR UPGRADE: Scriptural Story Cards, Sacred Verse Spotlight,
+   Interactive Mood Grid, Daily Spotlight & 4-7-8 Breathing Modal
+   ========================================================================== */
+
+.btn-breath-header {
+  background: linear-gradient(135deg, #FDF8ED 0%, #FBF0EF 100%);
+  border-color: rgba(200, 150, 62, 0.45);
+  color: #8B241F;
+}
+
+.btn-breath-header:hover {
+  background: linear-gradient(135deg, #FAF0D7 0%, #F7DFDD 100%);
+  transform: translateY(-1px);
+}
+
+/* Life Mood Cards Grid */
+.mood-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.15rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border-delicate);
+}
+
+.mood-card-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.95rem;
+  background: var(--bg-parchment);
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.mood-card-btn:hover {
+  background: #FFFDF8;
+  border-color: var(--accent-gold);
+  box-shadow: 0 4px 14px rgba(200, 150, 62, 0.14);
+  transform: translateY(-2px);
+}
+
+.mood-card-icon {
+  font-size: 1.45rem;
+  flex-shrink: 0;
+}
+
+.mood-card-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.mood-card-text strong {
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.mood-card-text small {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+/* Daily Scriptural Spotlight Showcase */
+.spotlight-showcase {
+  background: linear-gradient(135deg, #FFFDF8 0%, #FDF6E6 100%);
+  border: 1px solid rgba(200, 150, 62, 0.35);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 2rem;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.spotlight-nav-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+}
+
+.spotlight-section-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8C6218;
+}
+
+.spotlight-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.spotlight-dot-btn {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(200, 150, 62, 0.35);
+  background: rgba(255, 255, 255, 0.75);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.spotlight-dot-btn.active,
+.spotlight-dot-btn:hover {
+  background: var(--accent-terracotta);
+  color: #FFF;
+  border-color: var(--accent-terracotta);
+}
+
+.spotlight-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1.45rem;
+  color: var(--text-primary);
+  margin-bottom: 0.65rem;
+}
+
+.spotlight-sanskrit {
+  font-family: 'Eczar', Georgia, serif;
+  font-size: 1.25rem;
+  color: var(--accent-terracotta);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.spotlight-trans {
+  font-style: italic;
+  color: #6B4F1D;
+  font-size: 0.95rem;
+  margin-bottom: 0.9rem;
+}
+
+.spotlight-story {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+
+.spotlight-cta-btn {
+  background: var(--accent-terracotta);
+  color: #FFF;
+  border: none;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.spotlight-cta-btn:hover {
+  background: var(--accent-terracotta-hover);
+  transform: translateX(2px);
+}
+
+/* Companion Header Breath Pill */
+.companion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.companion-header-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-breath-pill {
+  background: linear-gradient(135deg, #E6FFFA 0%, #EBF8FF 100%);
+  border: 1px solid #81E6D9;
+  color: #234E52;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.voice-select-pill {
+  background: #FFFDF7;
+  border: 1px solid #D69E2E;
+  color: #744210;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  max-width: 240px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.voice-select-pill:focus {
+  box-shadow: 0 0 0 2px rgba(214, 158, 46, 0.4);
+}
+
+.btn-breath-pill:hover {
+  background: #B2F5EA;
+  transform: translateY(-1px);
+}
+
+/* Scriptural Story Card inside CompanionResponse */
+.scriptural-story-card {
+  background: linear-gradient(135deg, #FFFDF7 0%, #FDF4E3 100%);
+  border: 1px solid rgba(200, 150, 62, 0.42);
+  border-left: 5px solid var(--accent-gold);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.5rem;
+  margin: 1.25rem 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.story-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.story-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #8B241F;
+}
+
+.story-source-pill {
+  font-size: 0.76rem;
+  font-weight: 600;
+  background: rgba(200, 150, 62, 0.16);
+  color: #6E4B10;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+}
+
+.story-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 0.55rem;
+}
+
+.story-narrative {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: #292524;
+  margin-bottom: 0.85rem;
+}
+
+.story-takeaway {
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.9rem;
+  font-size: 0.92rem;
+  color: #5C3D0E;
+  border: 1px solid rgba(200, 150, 62, 0.25);
+}
+
+/* Sacred Verse Spotlight Card */
+.sacred-verse-card {
+  background: linear-gradient(135deg, #2D1810 0%, #4A251A 100%);
+  color: #FDF8ED;
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1.65rem;
+  margin: 1.25rem 0;
+  box-shadow: var(--shadow-md);
+}
+
+.verse-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+
+.verse-ref-badge {
+  font-family: 'Cinzel', serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #F6C873;
+  letter-spacing: 0.03em;
+}
+
+.verse-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.verse-action-btn {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #FDF8ED;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.verse-action-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.verse-sanskrit-deva {
+  font-family: 'Eczar', Georgia, serif;
+  font-size: 1.32rem;
+  line-height: 1.65;
+  color: #FFE4B5;
+  margin-bottom: 0.35rem;
+}
+
+.verse-translit {
+  font-size: 0.86rem;
+  color: #E2C9A8;
+  font-style: italic;
+  margin-bottom: 0.85rem;
+}
+
+.verse-translation {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #FFFFFF;
+  font-weight: 500;
+  margin-bottom: 0.85rem;
+}
+
+.verse-personal-meaning {
+  background: rgba(255, 255, 255, 0.1);
+  border-left: 3px solid #F6C873;
+  padding: 0.65rem 0.9rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  color: #FDECC8;
+}
+
+/* Interactive Steps Checklist */
+.gentle-steps-list.interactive {
+  list-style: none;
+  padding-left: 0;
+}
+
+.gentle-step-item.interactive {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background 0.15s ease;
+  margin-bottom: 0.45rem;
+}
+
+.gentle-step-item.interactive:hover {
+  background: rgba(200, 150, 62, 0.09);
+}
+
+.gentle-step-item.interactive.checked {
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+
+.step-checkbox {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  border: 2px solid var(--accent-gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #FFF;
+  background: transparent;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.gentle-step-item.interactive.checked .step-checkbox {
+  background: #2F855A;
+  border-color: #2F855A;
+}
+
+/* 4-7-8 Breathing Modal */
+.breath-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(28, 25, 23, 0.6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.breath-modal-card {
+  background: #FFFDF8;
+  border: 1px solid var(--border-delicate);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem 2rem;
+  max-width: 440px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  box-shadow: var(--shadow-lg);
+}
+
+.breath-close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-delicate);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.breath-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1.55rem;
+  margin-bottom: 0.35rem;
+}
+
+.breath-subtitle {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.breath-circle-stage {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.breath-halo {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200, 150, 62, 0.28) 0%, rgba(168, 50, 45, 0.05) 70%);
+  transition: transform 3.8s ease-in-out;
+}
+
+.breath-core {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #A8322D 0%, #C8963E 100%);
+  color: #FFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(168, 50, 45, 0.3);
+  transition: transform 3.8s ease-in-out;
+  z-index: 2;
+}
+
+.breath-halo.inhale,
+.breath-core.inhale {
+  transform: scale(1.28);
+}
+
+.breath-halo.hold,
+.breath-core.hold {
+  transform: scale(1.28);
+}
+
+.breath-halo.exhale,
+.breath-core.exhale {
+  transform: scale(0.9);
+  transition-duration: 7.5s;
+}
+
+.breath-phase-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.breath-countdown {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.breath-quote {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+/* Multi-Theme Recognition & Multi-Tradition Story Switcher */
+.detected-themes-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.themes-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-right: 0.25rem;
+}
+
+.theme-chip {
+  background: #FBF0EF;
+  color: #8B241F;
+  border: 1px solid rgba(168, 50, 45, 0.25);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+}
+
+.story-tradition-switcher {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 1px dashed rgba(200, 150, 62, 0.4);
+}
+
+.switcher-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #6E4B10;
+}
+
+.switcher-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.story-switch-btn {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(200, 150, 62, 0.45);
+  color: #5C3D0E;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.story-switch-btn.active,
+.story-switch-btn:hover {
+  background: var(--accent-terracotta);
+  border-color: var(--accent-terracotta);
+  color: #FFF;
+}

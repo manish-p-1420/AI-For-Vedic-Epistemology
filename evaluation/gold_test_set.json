@@ -1,0 +1,122 @@
+[
+  {
+    "query_id": "G01",
+    "query": "What is the definition of pratyakṣa (direct perception) in Nyāya?",
+    "category": "pramana_definition",
+    "school": "Nyaya",
+    "expected_passage_ids_contain": ["nyaya_sutra_bhasya_sarit"],
+    "expected_keywords_iast": ["pratyakṣ", "indriya", "artha"],
+    "must_not_abstain": true,
+    "note": "NS 1.1.4 defines pratyakṣa as cognition arising from contact of sense organ with object."
+  },
+  {
+    "query_id": "G02",
+    "query": "How does Nyāya define anumāna (inference) and what are its types?",
+    "category": "pramana_definition",
+    "school": "Nyaya",
+    "expected_passage_ids_contain": ["nyaya_sutra_bhasya_sarit"],
+    "expected_keywords_iast": ["anumān", "pūrvavat", "śeṣavat", "sāmānyato"],
+    "must_not_abstain": true,
+    "note": "NS 1.1.5 lists three types of inference: pūrvavat, śeṣavat, sāmānyatodṛṣṭa."
+  },
+  {
+    "query_id": "G03",
+    "query": "What is śabda as a pramāṇa in Nyāya epistemology?",
+    "category": "pramana_definition",
+    "school": "Nyaya",
+    "expected_passage_ids_contain": ["nyaya_sutra_bhasya_sarit"],
+    "expected_keywords_iast": ["śabd", "āpta", "vakya"],
+    "must_not_abstain": true,
+    "note": "NS 1.1.7 defines śabda as the statement of a trustworthy person (āptavākya)."
+  },
+  {
+    "query_id": "G04",
+    "query": "What are the pramāṇas recognised in the Yogasūtra?",
+    "category": "pramana_definition",
+    "school": "Yoga",
+    "expected_passage_ids_contain": ["patanjala_yogasastra_sarit"],
+    "expected_keywords_iast": ["pratyakṣ", "anumān", "āgam"],
+    "must_not_abstain": true,
+    "note": "YS 1.7 lists pratyakṣa, anumāna, āgama as the three pramāṇas."
+  },
+  {
+    "query_id": "G05",
+    "query": "How does Mīmāṃsā approach the authority of the Vedas as śabda pramāṇa?",
+    "category": "vedic_authority",
+    "school": "Mimamsa",
+    "expected_passage_ids_contain": ["tantravarttika_sarit"],
+    "expected_keywords_iast": ["veda", "śabd", "apauruṣ", "pramāṇ"],
+    "must_not_abstain": true,
+    "note": "Tantravarttika discusses apauruṣeyatva (authorlessness) as basis for Vedic authority."
+  },
+  {
+    "query_id": "G06",
+    "query": "What is the Vaiśeṣika account of perception?",
+    "category": "pramana_definition",
+    "school": "Vaisesika",
+    "expected_passage_ids_contain": ["padarthadharmasangraha_sarit"],
+    "expected_keywords_iast": ["pratyakṣ", "indriya"],
+    "must_not_abstain": true,
+    "note": "Padarthadharmasangraha discusses perception under pramāṇa section."
+  },
+  {
+    "query_id": "G07",
+    "query": "What does the Tarkabhāṣā say about the distinction between nirvikalpaka and savikalpaka pratyakṣa?",
+    "category": "pramana_subtypes",
+    "school": "Nyaya",
+    "expected_passage_ids_contain": ["tarkabhasa_sarit"],
+    "expected_keywords_iast": ["nirvikalp", "savikalp", "pratyakṣ"],
+    "must_not_abstain": true,
+    "note": "Tarkabhāṣā is a Nyāya-Vaiśeṣika synthesis that distinguishes the two types."
+  },
+  {
+    "query_id": "G08",
+    "query": "How does the Sarvadaśanasaṃgraha compare Nyāya and Mīmāṃsā views on pramāṇa?",
+    "category": "comparative",
+    "school": "Comparative Darsanas",
+    "expected_passage_ids_contain": ["sarvadarsanasangraha_sarit"],
+    "expected_keywords_iast": ["nyāy", "mīmāṃs", "pramāṇ"],
+    "must_not_abstain": true,
+    "note": "Sarvadarsanasangraha is Madhavacarya's compendium comparing all schools."
+  },
+  {
+    "query_id": "G09",
+    "query": "What is arthāpatti (postulation) as a pramāṇa in Mīmāṃsā?",
+    "category": "pramana_definition",
+    "school": "Mimamsa",
+    "expected_passage_ids_contain": ["tantravarttika_sarit"],
+    "expected_keywords_iast": ["arthāpatt", "pramāṇ"],
+    "must_not_abstain": false,
+    "note": "Arthāpatti is the fifth pramāṇa in Mīmāṃsā; may or may not appear in Tantravarttika excerpts."
+  },
+  {
+    "query_id": "G10",
+    "query": "What is upamāna (comparison/analogy) in Nyāya epistemology?",
+    "category": "pramana_definition",
+    "school": "Nyaya",
+    "expected_passage_ids_contain": ["nyaya_sutra_bhasya_sarit"],
+    "expected_keywords_iast": ["upamān", "sādṛśya"],
+    "must_not_abstain": false,
+    "note": "NS 1.1.6 defines upamāna as knowledge from similarity."
+  },
+  {
+    "query_id": "G11",
+    "query": "How does Advaita Vedānta treat the relationship between śabda and Brahman?",
+    "category": "vedic_authority",
+    "school": "Advaita Vedanta",
+    "expected_passage_ids_contain": ["atmabodhaprakarana_sarit"],
+    "expected_keywords_iast": ["brahm", "śabd", "ātm"],
+    "must_not_abstain": true,
+    "note": "Atmabodhaprakarana discusses Advaita view of Vedic śabda."
+  },
+  {
+    "query_id": "G12",
+    "query": "What is the Buddhist critique of Vedic authority as found in Jitari's Vedapramāṇyasiddhi?",
+    "category": "vedic_authority",
+    "school": "Buddhist (Purvapaksa)",
+    "expected_passage_ids_contain": ["vedapramanyasiddhi_sarit"],
+    "expected_keywords_iast": ["veda", "pramāṇ"],
+    "must_not_abstain": true,
+    "note": "Jitari argues against Vedic authority from a Buddhist perspective."
+  }
+]

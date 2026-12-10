@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/build/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Generated data & vector indexes (rebuildable via scripts)
+data/index/
+data/processed/
+*.db
+*.sqlite
+*.sqlite3
+
+# Scratch & temporary files
+scratch/
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo

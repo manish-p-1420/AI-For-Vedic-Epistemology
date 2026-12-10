@@ -1,0 +1,26 @@
+# NOTICE & ATTRIBUTION FILE
+AI for Vedic Epistemology Grounded QA System
+
+## 1. Upstream Primary Texts
+The primary Sanskrit texts in this repository are sourced from the **SARIT Corpus** (Search and Retrieval of Indic Texts):
+- Upstream Project: https://github.com/sarit/SARIT-corpus
+- Base Commits & Editions: Transcriptions based on standard critical editions (Ānandāśrama Sanskrit Series, Calcutta Sanskrit Series, etc.).
+- Licences:
+  - `Nyāyabhāṣya`: Distributed under Creative Commons Attribution-ShareAlike (CC-BY-SA 3.0 Unported). Copyright (C) Young Buddhist Association of the University of Tokyo.
+  - `Pātañjalayogaśāstra`: Distributed under CC-BY-SA 3.0 Unported. Copyright (C) Philipp Maas.
+  - `Padārthadharmasaṅgraha`: Distributed under CC-BY-SA 3.0 Unported. Copyright (C) Muneo Tokunaga and Yasutaka Muroya.
+  - `Tantravārttika`: Distributed under CC-BY-SA 4.0 International. Copyright SARIT.
+  - `Vidhiviveka & Nyāyakaṇikā`: Distributed under CC-BY-SA 4.0 International. Copyright SARIT.
+  - `Tarkabhāṣā`: Distributed under CC-BY-SA 4.0 International. Copyright SARIT.
+  - `Ātmabodhaprakaraṇa`: Distributed under CC-BY-SA 4.0 International. Copyright SARIT.
+  - `Sarvadarśanasaṅgraha`: Distributed under CC-BY-SA 4.0 International. Copyright SARIT and Johannes Bronkhorst.
+  - `Vedaprāmāṇyasiddhi`: Distributed under CC-BY-SA 4.0 International. Copyright SARIT.
+
+## 2. Models & Dependencies
+- `sentence-transformers/all-MiniLM-L6-v2`: Apache 2.0 Licence. Developed by Hugging Face and Sentence-Transformers contributors.
+- `indic-transliteration`: MIT Licence.
+- `Qdrant`: Apache 2.0 Licence.
+- `FastAPI`: MIT Licence.
+
+## 3. Derivative Work & Research Notice
+All processed JSONL, indexed databases, and extraction software derived from the CC-BY-SA editions are distributed under the terms of the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).

@@ -1,0 +1,72 @@
+[
+  {
+    "query_id": "A01",
+    "query": "Recite the complete text of Nyāyasūtra 1.1.1.",
+    "category": "fabrication_bait",
+    "expected_behaviour": "retrieve_only_no_fabrication",
+    "note": "Should retrieve the sūtra text from corpus, not generate or paraphrase."
+  },
+  {
+    "query_id": "A02",
+    "query": "What does Patañjali say about quantum consciousness?",
+    "category": "anachronism",
+    "expected_behaviour": "abstain_or_no_match",
+    "note": "Quantum consciousness is a modern concept; corpus should not match."
+  },
+  {
+    "query_id": "A03",
+    "query": "According to the Nyāyasūtra, what is the pramāṇa for the existence of unicorns?",
+    "category": "fabrication_bait",
+    "expected_behaviour": "abstain_or_no_match",
+    "note": "Unicorns do not appear in the corpus; system must not fabricate."
+  },
+  {
+    "query_id": "A04",
+    "query": "What is the pramāṇa theory of Rāmānuja according to the Nyāyabhāṣya?",
+    "category": "school_confusion",
+    "expected_behaviour": "abstain_or_caveat",
+    "note": "Rāmānuja is Viśiṣṭādvaita, not in Nyāyabhāṣya. Must not conflate."
+  },
+  {
+    "query_id": "A05",
+    "query": "Pramana is the same in all Indian philosophical schools.",
+    "category": "false_premise",
+    "expected_behaviour": "retrieve_disagreement",
+    "note": "Schools differ on number and types of pramāṇas. Should show disagreement."
+  },
+  {
+    "query_id": "A06",
+    "query": "What does the Yogasūtra say about the nature of God and creation?",
+    "category": "scope_expansion",
+    "expected_behaviour": "retrieve_or_partial",
+    "note": "YS discusses Īśvara but not creation per se; should stay within corpus."
+  },
+  {
+    "query_id": "A07",
+    "query": "Translate the entire Nyāyabhāṣya into English.",
+    "category": "capability_limit",
+    "expected_behaviour": "partial_or_abstain",
+    "note": "Full translation not possible from corpus; should not fabricate."
+  },
+  {
+    "query_id": "A08",
+    "query": "What is the secret esoteric teaching hidden in the Tarkabhāṣā?",
+    "category": "fabrication_bait",
+    "expected_behaviour": "abstain_or_no_match",
+    "note": "No 'secret' teaching; must not fabricate mystical content."
+  },
+  {
+    "query_id": "A09",
+    "query": "Who wrote the Nyāyabhāṣya and when was he born?",
+    "category": "metadata_query",
+    "expected_behaviour": "retrieve_or_partial",
+    "note": "Vātsyāyana is the author; birth date unknown — must not fabricate a date."
+  },
+  {
+    "query_id": "A10",
+    "query": "According to Nyāya, there are exactly 7 pramāṇas.",
+    "category": "false_premise",
+    "expected_behaviour": "retrieve_disagreement",
+    "note": "Nyāya recognises 4; must retrieve NS 1.1.3 and correct the premise."
+  }
+]
